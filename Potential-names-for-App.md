@@ -1,0 +1,2 @@
+- Spottr
+- Selfper (Selfie Helper)
