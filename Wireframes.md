@@ -2,7 +2,7 @@
 ![Login](https://d1852drf27jcnb.cloudfront.net/img/20160816/f2bPc1iKdUM9xsQvooxXhe6M_t.jpeg)
 
 ## Selfie Map
-![Selfie Map](https://d1rr5d9tr0qr0n.cloudfront.net/img/20160814/0FNJpGHrOcSCGQ9NWFwCU99T_t.jpeg)
+![Selfie Map](https://d1852drf27jcnb.cloudfront.net/img/20160816/36KT4074vp9F7GmpxNQoKhdq_t.jpeg)
 
 ## Create a New Selfie
 ![New Selfie](https://d1852drf27jcnb.cloudfront.net/img/20160814/0uCwtASIkWQNoBxVp6tvMzIW_t.jpeg)
