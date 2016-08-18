@@ -22,6 +22,7 @@
 ![Selfie Post Photos](https://d1852drf27jcnb.cloudfront.net/img/20160815/AdharzYWMt6EQyvHVBnIs5bX_t.jpeg)
 
 ## Options Menu
+![Options Menu](https://d2hyv9badvybhy.cloudfront.net/img/20160816/8CTE0wwK1BbypGmdA4X8TFVq_t.jpeg)
 ![Options Menu](https://d2akvak01ylxqg.cloudfront.net/img/20160815/lU6Z6Z9nYkbXiXfaHRjri1kp_t.jpeg)
 
 ## Selfie Settings
