@@ -10,10 +10,12 @@
 ## Add Selfie Post
 ![Add Selflie](https://d2hyv9badvybhy.cloudfront.net/img/20160815/NeSXXZon6YjUlbPcy37ERsTs_t.jpeg)
 
+
 ## My Selfie Posts
 ![My Selfie Posts](https://d1852drf27jcnb.cloudfront.net/img/20160815/UxyzSzHiU0uyEbaBnddMF3Du_t.jpeg)
 
 ## View existing Selfie
+![View Selfie](https://d2t0wh6ix0o6cc.cloudfront.net/img/20160816/PBYxNtGBJWzHiiDn8iNxQeFy_t.jpeg)
 ![View Selfie](https://d2hyv9badvybhy.cloudfront.net/img/20160815/NTvIHRiiv4ughVu5B2QaqZxP_t.jpeg)
 
 ## Selfie Post Photos
